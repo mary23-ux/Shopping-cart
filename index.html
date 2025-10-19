@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🛒 My Shopping Cart</h1>
+
+  <div class="cart">
+    <div class="cart-item">
+      <span class="item-name">Bag</span>
+      <img src="bag.png" class="image-item">
+      <span class="item-price">$50.00</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">♥</button>
+      <button class="delete-btn">🗑️</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <div class="cart-item">
+      <span class="item-name">basket-sneaker</span>
+      <img src="baskets.png" class="image-item">
+      <span class="item-price">$80.00</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">♥</button>
+      <button class="delete-btn">🗑️</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <div class="cart-item">
+      <span class="item-name">socks</span>
+      <img src="socks.png" class="image-item">
+      <span class="item-price">$20.00</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">2</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">♥</button>
+      <button class="delete-btn">🗑️</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <div class="cart-item">
+      <span class="item-name">glasses</span>
+      <img src="pair-of-silver-framed-sunglasses-on-a-stone-surface.jpg" class="image-item">
+      <span class="item-price">$30.00</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">♥</button>
+      <button class="delete-btn">🗑️</button>
+    </div>
+  </div>
+  
+
+
+
+
+  <div class="delete-item">
+    <img id="error-image" src="delete.png" alt="Error" style="display: none; width: 200px; margin-top: 20px;">
+  </div>
+
+  <div class="total">
+    <h2>Total: <span id="total-price">$0.00</span></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
